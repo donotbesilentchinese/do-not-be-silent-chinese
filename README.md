@@ -1,12 +1,11 @@
-# 不要沉默！不要沉默！不要沉默！ / Don't be silent! Don't be silent! Don't be silent!
-
-## 中文
+# 不要沉默! 不要沉默! 不要沉默! Don't be silent! Don't be silent! Don't be silent!
 
 我小的时候，父亲对我说过一句话。我相信，很多华人父亲都对自己的孩子说过同样的话：**“我们不惹事儿，但遇到事儿，我们不怕事儿！”**
 
 今天，我们遇到事儿了。可以说，这件事我们已经遇到很久了。我希望每一个华人都能在今天站出来面对。
 
 我们不擅长打砸抢式的游行。我们安静，我们沉默，我们勤勤恳恳地做好自己的事情。但我想，很多人也听过：
+
 
 > 起初他们抓捕社会主义者，我没有出声 —— 因为我不是社会主义者。
 >
@@ -26,9 +25,9 @@
 
 如果你是财务或金融从业者，请参与这个项目。你可以提供财务方面的帮助，或协助协调财务管理。
 
-我希望各行各业的华人都能用自己擅长的方式为此发声。是的，我们不用打砸抢，也能让这个社会看到我们的诉求：一个最基本的人权诉求。
+我希望各行各业的华人都能用自己擅长的方式为此发声。是的，我们不用打砸抢，也能让这个社会看到我们的诉求,一个最基本的人权诉求:
 
-作为华人，当我们辛勤工作了一天，我们没有不劳而获，我们仅希望在回家的路上平安。
+`作为华人，当我们辛勤工作了一天，我们没有不劳而获，我们仅希望在回家的路上平安。`
 
 ### 普通人可以做什么
 
@@ -75,9 +74,9 @@ If you are a lawyer or legal professional, please join this project. You can off
 
 If you work in finance or accounting, please join this project. You can offer financial expertise or help coordinate financial management.
 
-I hope Chinese people from all walks of life will speak out in the ways they know best. Yes, we can make our concerns heard without vandalism or looting: we are asking for a most basic human right.
+I hope Chinese people from all walks of life will speak out in the ways they know best. Yes, we can make our concerns heard without vandalism or looting, we are asking for a most basic human right:
 
-As Chinese people, after a long day of honest work, we ask only to make it home safely.
+`As Chinese people, after a long day of honest work, we ask only to make it home safely.`
 
 ### What you can do
 
