@@ -30,6 +30,11 @@
 
 作为华人，当我们辛勤工作了一天，我们没有不劳而获，我们仅希望在回家的路上平安。
 
+### 普通人可以做什么
+
+- [行动指南 (英文)](docs/how-to-help.md)
+- [写给市县政府、议员和公司管理层的邮件模板 (英文)](docs/email-templates.md)
+
 ### 项目目录
 
 本项目仍处于筹备阶段，欢迎大家共同讨论和完善。
@@ -73,6 +78,11 @@ If you work in finance or accounting, please join this project. You can offer fi
 I hope Chinese people from all walks of life will speak out in the ways they know best. Yes, we can make our concerns heard without vandalism or looting: we are asking for a most basic human right.
 
 As Chinese people, after a long day of honest work, we ask only to make it home safely.
+
+### What you can do
+
+- [Action guide](docs/how-to-help.md)
+- [Email templates for local officials, lawmakers, and workplace leaders](docs/email-templates.md)
 
 ### Project directories
 
