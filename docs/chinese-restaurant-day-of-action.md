@@ -28,6 +28,21 @@ When you share this proposal, feel free to tag an actor respectfully in a public
 
 > If Chinese food has been part of your story, please stand with the people who make it. Everyone should be able to get home safely after a day's work.
 
+### Outreach posts on X
+
+If you see one of these posts, please consider sharing it or writing a similar request in your own words. Link to [this proposal](https://github.com/donotbesilentchinese/do-not-be-silent-chinese/blob/main/docs/chinese-restaurant-day-of-action.md) and invite the actor to help people hear why restaurant workers deserve a safe trip home. If you reach out through a fan account, ask them to pass the invitation along.
+
+- [Jerry Seinfeld (@JerrySeinfeld)](https://x.com/lanezhao/status/2129756279497515142)
+- [Julia Louis-Dreyfus (@OfficialJLD)](https://x.com/lanezhao/status/2129756316973564124)
+- [Courteney Cox (@courteneycox)](https://x.com/lanezhao/status/2129756325102186607)
+- [Lisa Kudrow (@LisaKudrow)](https://x.com/lanezhao/status/2129756335147561007)
+- [Matt LeBlanc (@Matt_LeBlanc)](https://x.com/lanezhao/status/2129756800635572584)
+- [Henry Golding (@henrygolding)](https://x.com/lanezhao/status/2129756898283123172)
+- [Kunal Nayyar (@KunalNayyar)](https://x.com/lanezhao/status/2129757308083376221) (account ownership unverified)
+- [Constance Wu (@ConstanceWu)](https://x.com/lanezhao/status/2129757316992176257) (account ownership unverified)
+- [Jennifer Aniston (@onlyjenfaniston)](https://x.com/lanezhao/status/2129757610547261690) (fan account asked to pass it along)
+- [Jim Parsons (@tiabeanyparsons)](https://x.com/lanezhao/status/2129757618206060979) (fan account asked to pass it along)
+
 ## To everyone who loves Chinese food
 
 People of many backgrounds come together at Chinese restaurants for weeknight dinners, celebrations, and holidays. For some American Jewish families, going out for Chinese food on Christmas is a tradition. Even on holidays like Thanksgiving and Christmas, some Chinese restaurants stay open, with people cooking in the kitchen and serving tables while neighbors sit down together. On any given day of the year, there are Chinese restaurants doing that work for their communities. [American Jewish Historical Society on the Christmas tradition](https://ajhs.org/an-american-jewish-tradition-kosher-chinese-christmas/)
