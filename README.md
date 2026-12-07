@@ -41,6 +41,13 @@
 - [行动指南](docs/how-to-help.zh-CN.md)
 - [邮件模板 (英文)](docs/email-templates.md)
 
+### 参与规则
+
+- 请勿在项目中发表与本项目无关的政治观点。
+- 请勿在项目中添加任何商业推广。
+
+这两条适用于项目文档、Issues、Pull Requests 和评论。
+
 ### 项目目录
 
 本项目仍处于筹备阶段，欢迎大家共同讨论和完善。
@@ -96,6 +103,13 @@ I hope Chinese people from all walks of life will speak out in the ways they kno
 
 - [Action guide](docs/how-to-help.md)
 - [Email templates](docs/email-templates.md)
+
+### Participation guidelines
+
+- Please keep political views unrelated to this project out of project discussions and contributions.
+- Please do not add any commercial promotion to the project.
+
+These guidelines apply to project documentation, issues, pull requests, and comments.
 
 ### Project directories
 
