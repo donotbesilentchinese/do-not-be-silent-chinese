@@ -31,7 +31,7 @@
 
 ### 普通人可以做什么
 
-- [行动指南 (英文)](docs/how-to-help.md)
+- [行动指南](docs/how-to-help.zh-CN.md)
 - [邮件模板 (英文)](docs/email-templates.md)
 
 ### 项目目录
