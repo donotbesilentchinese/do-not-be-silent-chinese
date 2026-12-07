@@ -24,6 +24,21 @@
 
 > If Chinese food has been part of your story, please stand with the people who make it. Everyone should be able to get home safely after a day's work.
 
+### 已发布的 X 邀请帖
+
+如果你看到下面的帖子，欢迎转发，也可以用自己的话发出类似的请求。请附上[英文倡议链接](https://github.com/donotbesilentchinese/do-not-be-silent-chinese/blob/main/docs/chinese-restaurant-day-of-action.md)，邀请演员为餐馆工作者平安下班回家的权利发声。如果联系的是粉丝账号，可以请他们帮忙转达。
+
+- [Jerry Seinfeld (@JerrySeinfeld)](https://x.com/lanezhao/status/2129756279497515142)
+- [Julia Louis-Dreyfus (@OfficialJLD)](https://x.com/lanezhao/status/2129756316973564124)
+- [Courteney Cox (@courteneycox)](https://x.com/lanezhao/status/2129756325102186607)
+- [Lisa Kudrow (@LisaKudrow)](https://x.com/lanezhao/status/2129756335147561007)
+- [Matt LeBlanc (@Matt_LeBlanc)](https://x.com/lanezhao/status/2129756800635572584)
+- [Henry Golding (@henrygolding)](https://x.com/lanezhao/status/2129756898283123172)
+- [Kunal Nayyar (@KunalNayyar)](https://x.com/lanezhao/status/2129757308083376221)（账号未核实为本人）
+- [Constance Wu (@ConstanceWu)](https://x.com/lanezhao/status/2129757316992176257)（账号未核实为本人）
+- [Jennifer Aniston (@onlyjenfaniston)](https://x.com/lanezhao/status/2129757610547261690)（请粉丝账号转达）
+- [Jim Parsons (@tiabeanyparsons)](https://x.com/lanezhao/status/2129757618206060979)（请粉丝账号转达）
+
 ## 给喜欢中餐的每一位朋友
 
 来自不同族裔和生活背景的人，会在同一家中餐馆吃饭、聚会、过节。有些美国犹太家庭还保留着圣诞节相约吃中餐的传统。感恩节、圣诞节这样的公共假日，也有中餐馆照常开门，有人在后厨炒菜，有人在前厅端菜。一年 365 天，总有中餐馆在为街坊做饭。这是一份实实在在的劳动，也是中餐馆每天为社区做的一点事。[美国犹太历史学会对圣诞吃中餐传统的记载](https://ajhs.org/an-american-jewish-tradition-kosher-chinese-christmas/)
