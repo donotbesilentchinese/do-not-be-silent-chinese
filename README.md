@@ -19,11 +19,18 @@
 
 所以今天，我恳求你们站出来。不是要你们做自己不擅长的事，而是用我们擅长的方式发声。
 
-如果你是程序员，请参与这个项目。你可以提出 Issue、提交 Pull Request，帮助组织和完善项目。详见[程序员贡献指南](docs/developer-contributions.zh-CN.md)。
-
-如果你是律师或法律从业者，请参与这个项目。你可以提供法律方面的帮助，或协助协调法律事宜。
-
 如果你是财务或金融从业者，请参与这个项目。你可以提供财务方面的帮助，或协助协调财务管理。
+
+### 招募早期志愿者
+
+| 角色 | 可以从哪里开始 |
+| --- | --- |
+| 仓库维护者 | 帮忙整理 Issues、审阅 PR、协调合并和维护发布流程。可以先认领一个 Issue 或参与一次代码审阅。详见[程序员贡献指南](docs/developer-contributions.zh-CN.md)。 |
+| 设计师 | 为后续活动设计海报、社交媒体图和网站视觉。可以先提议一张中英双语活动海报的版式。 |
+| 法律志愿者 | 帮忙审阅公开声明、写信模板和联署方案，协助整理可转介的法律援助资源。 |
+| 项目协调人员 | 帮忙对接志愿者、记录讨论和决定、跟进任务，推动大家把提案落实为下一步行动。 |
+
+有兴趣的话，请到 [GitHub Issues](https://github.com/donotbesilentchinese/do-not-be-silent-chinese/issues) 留言或开一个 Issue，简单说说你想参与的角色和愿意先做的一件事。
 
 我希望各行各业的华人都能用自己擅长的方式为此发声。是的，我们不用打砸抢，也能让这个社会看到我们的诉求,一个最基本的人权诉求:
 
@@ -68,11 +75,18 @@ We are not accustomed to protests marked by vandalism and looting. We are quiet,
 
 So today, I ask you to stand up. I am not asking you to do something that doesn't suit you, but to speak out in the ways you know best.
 
-If you are a programmer, please join this project. You can open an issue or submit a pull request to help organize and improve it. See the [developer contribution guide](docs/developer-contributions.md).
-
-If you are a lawyer or legal professional, please join this project. You can offer legal assistance or help coordinate legal matters.
-
 If you work in finance or accounting, please join this project. You can offer financial expertise or help coordinate financial management.
+
+### Help shape the project as an early volunteer
+
+| Role | Where to start |
+| --- | --- |
+| Repository maintainers | Organize issues, review pull requests, coordinate merges, and help maintain the release process. Start by picking up an issue or reviewing a PR. See the [developer contribution guide](docs/developer-contributions.md). |
+| Designers | Create posters, social graphics, and visuals for the public website. A layout for a bilingual event poster is one place to start. |
+| Legal volunteers | Help review public statements, outreach templates, and petition proposals, and identify legal aid organizations that can assist community members. |
+| Project coordinators | Connect volunteers, document discussions and decisions, follow up on tasks, and help turn proposals into next steps. |
+
+Interested? Visit [GitHub Issues](https://github.com/donotbesilentchinese/do-not-be-silent-chinese/issues) and leave a comment or open an issue with the role you're interested in and one thing you'd like to start with.
 
 I hope Chinese people from all walks of life will speak out in the ways they know best. Yes, we can make our concerns heard without vandalism or looting, we are asking for a most basic human right:
 
