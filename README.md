@@ -19,7 +19,7 @@
 
 所以今天，我恳求你们站出来。不是要你们做自己不擅长的事，而是用我们擅长的方式发声。
 
-如果你是程序员，请参与这个项目。你可以提出 Issue、提交 Pull Request，帮助组织和完善项目。
+如果你是程序员，请参与这个项目。你可以提出 Issue、提交 Pull Request，帮助组织和完善项目。详见[程序员贡献指南](docs/developer-contributions.zh-CN.md)。
 
 如果你是律师或法律从业者，请参与这个项目。你可以提供法律方面的帮助，或协助协调法律事宜。
 
@@ -68,7 +68,7 @@ We are not accustomed to protests marked by vandalism and looting. We are quiet,
 
 So today, I ask you to stand up. I am not asking you to do something that doesn't suit you, but to speak out in the ways you know best.
 
-If you are a programmer, please join this project. You can open an issue or submit a pull request to help organize and improve it.
+If you are a programmer, please join this project. You can open an issue or submit a pull request to help organize and improve it. See the [developer contribution guide](docs/developer-contributions.md).
 
 If you are a lawyer or legal professional, please join this project. You can offer legal assistance or help coordinate legal matters.
 
