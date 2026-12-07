@@ -40,6 +40,7 @@
 
 - [行动指南](docs/how-to-help.zh-CN.md)
 - [邮件模板 (英文)](docs/email-templates.md)
+- [全美中餐馆共同表态日倡议](docs/chinese-restaurant-day-of-action.zh-CN.md)
 
 ### 参与规则
 
@@ -103,6 +104,7 @@ I hope Chinese people from all walks of life will speak out in the ways they kno
 
 - [Action guide](docs/how-to-help.md)
 - [Email templates](docs/email-templates.md)
+- [A Nationwide Day of Action for Chinese Restaurants](docs/chinese-restaurant-day-of-action.md)
 
 ### Participation guidelines
 
